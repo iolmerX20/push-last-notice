@@ -1,0 +1,103 @@
+{
+  "source": "bafa3166eee2a334a00ca9cb0f4ab5cc781191482b197fffd83011b7512e965a",
+  "width": 1920,
+  "height": 1080,
+  "frames": [
+    {
+      "name": "01 — Входящий.jpg",
+      "scene": "incoming",
+      "key": 213,
+      "hud": false,
+      "sha256": "38e10ff32e90af33daab46776f41c967890d1acdb7bbd53a1d74f55b90446d3a",
+      "bytes": 1164850
+    },
+    {
+      "name": "02 — На крыше.jpg",
+      "scene": "roof",
+      "key": 100,
+      "hud": true,
+      "sha256": "b849b6aeafa7a6dca6cabd2e3a6ecea4f2cdb131e2f9c1452f74749d681ea12a",
+      "bytes": 959571
+    },
+    {
+      "name": "03 — Выбор сотрудника.jpg",
+      "scene": "lineup",
+      "key": 105,
+      "hud": true,
+      "sha256": "f7c83f157baf666d7d17d170e1df7a0921d7cca3a8a4b1a6993319ae14a6c7b9",
+      "bytes": 877758
+    },
+    {
+      "name": "04 — Инкассация.jpg",
+      "scene": "counter",
+      "key": 123,
+      "hud": true,
+      "sha256": "60722a89271795f28edb9ae391cf2e339f98ad5c721359b5a991382e22dda6b3",
+      "bytes": 1185752
+    },
+    {
+      "name": "05 — Ложная цель.jpg",
+      "scene": "paper",
+      "key": 154,
+      "hud": true,
+      "sha256": "aeeab5501c1840659313c27c29c62dbb56d8f7063818a13a028ac5af15f5d712",
+      "bytes": 1174438
+    },
+    {
+      "name": "06 — Вклад.jpg",
+      "scene": "return",
+      "key": 76,
+      "hud": true,
+      "sha256": "524833e70bb81e294d45cb35dc12ea3b8c8a14430c87e76c77014204319abf7f",
+      "bytes": 1082689
+    },
+    {
+      "name": "07 — Рассылка.jpg",
+      "scene": "fan",
+      "key": 70,
+      "hud": true,
+      "sha256": "ce2fa4df9b6597cb0dcbe782f927140a340e89e8ef7daafb37bad81752e86465",
+      "bytes": 1248725
+    },
+    {
+      "name": "08 — Колокол.jpg",
+      "scene": "bell",
+      "key": 276,
+      "hud": false,
+      "sha256": "ae681e9b64342ac7445c641256300431bf4d0496e26dccb8cbbbbb2c43c89b86",
+      "bytes": 1070552
+    },
+    {
+      "name": "09 — Пробуждение эха.jpg",
+      "scene": "bell",
+      "key": 337,
+      "hud": false,
+      "sha256": "9c6b49483eae079b5abf17a64401865b1e1094c866c7424013295b06c259c22e",
+      "bytes": 977531
+    },
+    {
+      "name": "10 — Повторная отправка.jpg",
+      "scene": "bell",
+      "key": 641,
+      "hud": true,
+      "sha256": "6cee49c91ff7a3e248e1bb4abb7384e877c516eaec229f753ca90de4cdfe5e0c",
+      "bytes": 1197420
+    },
+    {
+      "name": "11 — Ловушка.jpg",
+      "scene": "collision",
+      "key": 173,
+      "hud": true,
+      "sha256": "b9696699488d29866abbf5d684537d666b7f8ac2d0b8fe7f24143f323ee30368",
+      "bytes": 1128946
+    },
+    {
+      "name": "12 — Пуш сбит с лап.jpg",
+      "scene": "collision",
+      "key": 330,
+      "hud": true,
+      "sha256": "8451431b3191cb78d89420d74c1faf777847b3b42929623953b9c2f336d65d55",
+      "bytes": 1079267
+    }
+  ]
+}

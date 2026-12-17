@@ -1,0 +1,22 @@
+{
+  "chrome": {
+    "ext": [
+      "EXT_color_buffer_float",
+      "EXT_color_buffer_half_float"
+    ],
+    "gl": 0,
+    "hero": "150",
+    "version": "159.0.8154.59",
+    "sha256": "bafa3166eee2a334a00ca9cb0f4ab5cc781191482b197fffd83011b7512e965a"
+  },
+  "webkit": {
+    "ext": [
+      "EXT_color_buffer_float",
+      "EXT_color_buffer_half_float"
+    ],
+    "gl": 0,
+    "hero": "150",
+    "version": "27.2",
+    "sha256": "bafa3166eee2a334a00ca9cb0f4ab5cc781191482b197fffd83011b7512e965a"
+  }
+}

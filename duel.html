@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Бой • ПУШ</title><link rel="icon" href="data:,"><style>body{margin:0;background:#111;overflow:hidden}canvas{width:100vw;height:100vh;display:block}</style></head>
+<body><canvas id="frame"></canvas><script type=module>
+import {World} from './src/world.js'
+import {MAX_HP} from './src/cast.js'
+import {dir,move,pos,plus,point,angle,dist,PI} from './src/math.js'
+const game=window.game=new World(document.querySelector('canvas'))
+await game.load()
+const params=new URLSearchParams(location.search)
+game.stage.resize(innerWidth,innerHeight,Number(params.get('q')??2),true)
+window.reset=(id=0,mode='duel')=>{
+ const d=game.start(id)
+ const {h,b}=d.f
+ if(mode==='pounce'){d.f.phase=2;b.phase=2;b.rung=true;d.f.echoCount=1;b.hp=MAX_HP*.38}
+ if(mode==='jump')d.f.attack('jump')
+ if(mode==='fan')d.f.attack('fan')
+ if(mode==='pair'){move(b,plus(h,dir(angle(h,b)),4));d.f.attack('pair')}
+ if(mode==='end')d.f.bossHit(MAX_HP)
+ if(mode==='death')d.f.hurt(1000,'slam')
+ if(mode==='bell')d.f.bossHit(MAX_HP*.5)
+ d.shake=0;d.tick(0);d.draw()
+ window.d=d
+ return true
+}
+window.reset()
+window.ready=true
+</script></body></html>

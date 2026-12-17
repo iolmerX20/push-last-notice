@@ -1,0 +1,109 @@
+{
+  "engine": "webkit",
+  "version": "27.2",
+  "hardware": "Apple M4 Pro",
+  "os": "darwin 27.2.0",
+  "memoryGiB": 24,
+  "mode": "play",
+  "sha256": "bafa3166eee2a334a00ca9cb0f4ab5cc781191482b197fffd83011b7512e965a",
+  "checks": [
+    {
+      "tag": "offline load",
+      "result": {
+        "loaded": 2615,
+        "gpu": "Apple GPU",
+        "canvas": [
+          1280,
+          720
+        ],
+        "dpr": 1,
+        "title": 1250,
+        "fonts": 8,
+        "standalone": true,
+        "files": 45
+      }
+    },
+    {
+      "tag": "Вера loop",
+      "result": [
+        640,
+        360,
+        4.4
+      ]
+    },
+    {
+      "tag": "Ян loop",
+      "result": [
+        640,
+        360,
+        4.4
+      ]
+    },
+    {
+      "tag": "Майя loop",
+      "result": [
+        640,
+        360,
+        4.4
+      ]
+    },
+    {
+      "tag": "Вера loop",
+      "result": [
+        640,
+        360,
+        4.4
+      ]
+    },
+    {
+      "tag": "incoming dash blocked via E",
+      "result": true
+    },
+    {
+      "tag": "keyboard and mouse at 1280 × 720",
+      "result": {
+        "frames": 275,
+        "meanFPS": 59.549588566478995,
+        "medianMs": 17,
+        "p95ms": 22
+      }
+    },
+    {
+      "tag": "all five quality settings",
+      "result": true
+    },
+    {
+      "tag": "loss to first attack, ms",
+      "result": 81
+    },
+    {
+      "tag": "skill and pause 1",
+      "result": true
+    },
+    {
+      "tag": "skill and pause 2",
+      "result": true
+    },
+    {
+      "tag": "external requests",
+      "result": 0
+    },
+    {
+      "tag": "re-entry and return to title",
+      "result": true
+    }
+  ],
+  "gl": {
+    "gpu": "Apple GPU",
+    "canvas": [
+      1280,
+      720
+    ],
+    "dpr": 1,
+    "title": 1250,
+    "fonts": 8,
+    "standalone": true,
+    "files": 45
+  },
+  "initMs": 2615
+}

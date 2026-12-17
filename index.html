@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#110f0d">
+<meta name="description" content="Последняя смена в горном хранилище. Три сотрудника, один заснеженный двор и одно очень большое уведомление.">
+<title>ПУШ · Последнее уведомление</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M4 5L61 2 59 58 2 62Z' fill='%23992a1c'/%3E%3Cg fill='none' stroke='%23ffe2b1' stroke-width='3'%3E%3Cpath d='M10 15L54 13 53 49 9 51Z M10 15L32 36 54 13M10 50L26 30M53 49L38 30'/%3E%3Ccircle cx='32' cy='32' r='8' fill='%23a02a1c'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="./src/main.css">
+</head>
+<body data-view="load">
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+<defs>
+<symbol id="seal" viewBox="0 0 55 59">
+ <path fill="#9c2018" d="M3 2 51 3l2 51L1 56Z"/>
+ <g stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M5 6 48 7l1 44-44 1Z M9 10l.4 14 12-11m-12 8 11 2 1-13h12v13l11-2 .2-10-10 2 10 10M10 43h8l1-8H9m36 8h-8l-1-8h9"/>
+ <path d="m26 20-11 9 11 10 13-10Zm-3 9 3-3 4 3-4 4ZM10 48h33m-16-9-.1 8m.3-20V11M8 29h7m24 0h6M22 48l-4-4m14 4 4-4"/>
+ </g>
+</symbol>
+<symbol id="music" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h5l7-6v20l-7-6H4z"/><path d="M20 11q5 5 0 10m4-14q9 9 0 18"/></g></symbol>
+<symbol id="silence" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" d="M4 12h5l7-6v20l-7-6H4z M21 12l8 8m0-8-8 8"/></symbol>
+<symbol id="point" viewBox="0 0 78 28">
+ <path d="M0 14h77M3 14Q20 11 26 6L34 0l11 9 9-5 9 10-9 10-9-5-11 9-8-6Q20 17 3 14Z M28 14l6-6 7 6-7 6ZM44 14l9-8 6 8-6 8Z" stroke="currentColor" fill="none" stroke-width="1.4"/>
+ <path fill="currentColor" d="m18 14 5-4 4 4-4 4zM49 14l4-4 4 4-4 4-4-4m13 0 6-4 9 4-9 4Z"/>
+</symbol>
+<symbol id="arrow" viewBox="0 0 32 23"><path d="M2 11h29m-19-9L2 11l10 10" stroke="currentColor" stroke-width="1.6" fill="none"/></symbol>
+<symbol id="star" viewBox="0 0 52 50"><path d="M26 2l6.88 14.94L50 20 37.44 31.7 41 48 26 39.51 11 48l3.56-16.3L2 20l17.12-3.06Z" fill="currentColor" stroke="currentColor" stroke-width="1.3"/></symbol>
+<symbol id="bloom" viewBox="0 0 36 36"><g stroke="currentColor" stroke-width="1.24" fill="none"><path d="m18 0 6 12 12 6-12 6-6 12-6-12-12-6 12-6Z M18 6l12 12-12 12L6 18Z"/><circle cx="18" cy="18" r="6"/></g><path fill="currentColor" d="M18 13l5 5-5 5-5-5Z"/></symbol>
+</defs>
+</svg>
+<div id="screen">
+<canvas id="frame" aria-label="Горное хранилище"></canvas>
+<section id="load" class="scene">
+  <div class="loading">
+    <svg class="crest" aria-hidden="true"><use href="#seal"/></svg>
+    <p>В горном хранилище осталось одно недоставленное уведомление.<br>За ночь оно выросло до размеров дома.</p>
+    <div id="progress" role="progressbar" aria-label="Загрузка игры" aria-valuemin="0" aria-valuemax="100"><span></span></div>
+    <p id="load-error" hidden></p>
+  </div>
+</section>
+<section id="intro" class="scene" hidden>
+  <div class="intro-title">
+    <h1><img id="title" alt="Пуш" draggable="false"><svg aria-hidden="true" class="crest"><use href="#seal"/></svg></h1>
+    <div class="caption"><i></i><span>Последнее уведомление</span><i></i></div>
+    <button id="begin" class="brush" data-action="begin">Начать смену</button>
+  </div>
+</section>
+<section id="choose" class="scene" hidden>
+  <button class="back" data-action="back"><svg><use href="#arrow"/></svg>К началу</button>
+  <h2 class="choose-title">Выберите сотрудника</h2>
+  <div class="lineup" role="group" aria-label="Сотрудники">
+   <button data-hero="0"><span>Вера</span></button>
+   <button data-hero="1"><span>Ян</span></button>
+   <button data-hero="2"><span>Майя</span></button>
+  </div>
+  <div class="dossier">
+   <div id="details" aria-live="polite">
+    <div class="pretitle" id="job"></div>
+    <h2 id="who"></h2>
+    <div class="weapon"><svg><use href="#bloom"/></svg><span id="arm"></span></div>
+    <div class="motto" id="motto"></div>
+   </div>
+   <div class="example">
+    <video id="preview" aria-label="Ответ на рывок Пуша" muted loop playsinline preload="auto" disablepictureinpicture></video>
+   </div>
+   <div class="ability">
+    <h3><kbd>E</kbd><span id="power"></span></h3>
+    <p id="skill-tip"></p>
+   </div>
+   <button class="brush" data-action="play">Выйти во двор</button>
+  </div>
+</section>
+<section id="fight" class="scene" aria-label="Поединок" hidden>
+ <div id="enemy">
+   <h2>Пуш, хранитель смены</h2>
+   <div class="life">
+    <svg class="lt"><use href="#point"/></svg>
+    <div id="boss-hp" class="meter" role="meter" aria-label="Здоровье Пуша"><i></i></div>
+    <svg class="rt"><use href="#point"/></svg>
+   </div>
+   <div id="second" class="pretitle">Повторная отправка</div>
+ </div>
+ <div class="vital">
+   <div id="coffee" class="item"><kbd>Q</kbd></div>
+   <div class="readings">
+     <div id="hero-hp" class="meter" role="meter" aria-label="Здоровье"><i></i></div>
+     <div id="stamina" class="meter" role="meter" aria-label="Выносливость"><i></i></div>
+     <div id="sips" aria-label="Кофе"><i></i><i></i></div>
+   </div>
+ </div>
+ <div class="ability-state">
+   <div class="spell">
+    <span id="ability-name"></span>
+    <div id="cooldown-text"></div>
+    <div id="beads"><i></i><i></i><i></i></div>
+   </div>
+   <div id="medal" class="item"><span id="cooldown"></span><kbd>E</kbd></div>
+ </div>
+ <div id="action-note" role="status"></div>
+ <div id="keys"><span><kbd>WASD</kbd> Движение</span><span><kbd>Пробел</kbd> Перекат</span><span><kbd>ЛКМ</kbd><kbd>ПКМ</kbd> Удары</span><span><kbd>Esc</kbd> Пауза</span></div>
+</section>
+<section id="pause" class="scene" hidden>
+ <div class="pause-choices">
+   <div class="pretitle" id="phase-label">Доставка</div>
+   <h2>Пауза</h2>
+   <div class="actions">
+    <button class="brush" data-action="resume">Продолжить</button>
+    <button class="ghost" data-action="again">Повторить</button>
+    <button class="ghost" data-action="choose">Сменить сотрудника</button>
+   </div>
+   <div class="options">
+    <button data-action="quality"><span>Графика</span><b id="level"></b></button>
+    <button data-action="shake"><span>Тряска камеры</span><b id="motion"></b></button>
+    <button data-action="audio"><span>Звук</span><b id="audio"></b></button>
+    <button data-action="fullscreen"><span>Полный экран</span><b id="size"></b></button>
+    <button id="retry-audio" data-action="reconnect" hidden title="Проверьте устройство вывода звука и повторите подключение"><span>Аудиовыход не отвечает</span><b>Подключить заново</b></button>
+   </div>
+ </div>
+ <div class="commands">
+   <h3 class="pretitle">Управление</h3>
+   <dl>
+    <dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>Движение</dd>
+    <dt><kbd>Пробел</kbd></dt><dd>Перекат</dd>
+    <dt><kbd>ЛКМ</kbd> / <kbd>J</kbd></dt><dd>Лёгкий удар</dd>
+    <dt><kbd>ПКМ</kbd> / <kbd>K</kbd></dt><dd>Тяжёлый удар</dd>
+    <dt><kbd>E</kbd></dt><dd id="pause-skill"></dd>
+    <dt><kbd>Q</kbd></dt><dd>Кофе</dd>
+    <dt><kbd>Esc</kbd></dt><dd>Продолжить</dd>
+   </dl>
+   <p id="pause-tip"></p>
+ </div>
+</section>
+<section id="lost" class="scene" hidden>
+ <div class="fallen">
+  <svg class="crest"><use href="#seal"/></svg>
+  <h2>Не доставлено</h2>
+  <button class="brush" data-action="again">Повторить</button>
+  <button class="ghost" data-action="choose">Сменить сотрудника</button>
+ </div>
+</section>
+<section id="won" class="scene" hidden>
+  <div class="review">
+    <svg class="crest"><use href="#seal"/></svg>
+    <h2>Оцените качество обслуживания</h2>
+    <div id="stars" role="group" aria-label="Оценка"></div>
+    <div id="receipt" hidden>
+     <div id="stats"><span>Время <b id="elapsed"></b></span><i></i><span>Попыток <b id="attempts"></b></span></div>
+     <button class="brush" data-action="choose">Сменить сотрудника</button>
+    </div>
+  </div>
+</section>
+<button id="sound" hidden data-action="audio" aria-label="Выключить звук" title="Звук · M"><svg id="speaker"><use href="#music"/></svg></button>
+<div id="curtain"></div>
+</div>
+<noscript>Чтобы открыть двор, разрешите JavaScript в браузере.</noscript>
+<script type="module" src="./src/app.js"></script>
+</body>
+</html>
+

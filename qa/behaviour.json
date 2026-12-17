@@ -1,0 +1,38 @@
+{
+  "chrome": {
+    "browser": "159.0.8154.59",
+    "sha256": "bafa3166eee2a334a00ca9cb0f4ab5cc781191482b197fffd83011b7512e965a",
+    "backButton": true,
+    "instantPause": {
+      "view": "pause",
+      "opacity": "0",
+      "motion": "Выкл"
+    },
+    "shiftClick": true,
+    "pauseRetry": true,
+    "preferences": [
+      "Ультра",
+      "Вкл",
+      "Выкл"
+    ],
+    "noStorage": true
+  },
+  "webkit": {
+    "browser": "27.2",
+    "sha256": "bafa3166eee2a334a00ca9cb0f4ab5cc781191482b197fffd83011b7512e965a",
+    "backButton": true,
+    "instantPause": {
+      "view": "pause",
+      "opacity": "0",
+      "motion": "Выкл"
+    },
+    "shiftClick": true,
+    "pauseRetry": true,
+    "preferences": [
+      "Ультра",
+      "Вкл",
+      "Выкл"
+    ],
+    "noStorage": true
+  }
+}

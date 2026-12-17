@@ -1,0 +1,75 @@
+{
+  "chrome": {
+    "sha256": "bafa3166eee2a334a00ca9cb0f4ab5cc781191482b197fffd83011b7512e965a",
+    "version": "159.0.8154.59",
+    "sink": "virtual device",
+    "selection": {
+      "rms": 0.10362250756064761,
+      "peak": 0.31949377059936523,
+      "t": 1.4506666666666668,
+      "gain": 0.8109999895095825,
+      "state": "running"
+    },
+    "muted": {
+      "rms": 0,
+      "peak": 0,
+      "t": 2.517333333333333,
+      "gain": 0,
+      "state": "running"
+    },
+    "fight": {
+      "rms": 0.08810528633559477,
+      "peak": 0.32255643606185913,
+      "t": 3.8186666666666667,
+      "gain": 0.8109999895095825,
+      "state": "running"
+    },
+    "music": [
+      {
+        "sec": 48,
+        "channels": 2,
+        "rate": 48000
+      },
+      {
+        "sec": 60,
+        "channels": 2,
+        "rate": 48000
+      }
+    ]
+  },
+  "webkit": {
+    "sha256": "bafa3166eee2a334a00ca9cb0f4ab5cc781191482b197fffd83011b7512e965a",
+    "version": "27.2",
+    "sink": "offline render",
+    "selection": {
+      "rms": 0.11720605370389622,
+      "peak": 0.34480446577072144,
+      "from": 1,
+      "to": 1.375
+    },
+    "muted": {
+      "rms": 0,
+      "peak": 0,
+      "from": 2.5,
+      "to": 2.875
+    },
+    "fight": {
+      "rms": 0.09885744578164397,
+      "peak": 0.3597484529018402,
+      "from": 4.125,
+      "to": 4.75
+    },
+    "music": [
+      {
+        "sec": 48,
+        "channels": 2,
+        "rate": 48000
+      },
+      {
+        "sec": 60,
+        "channels": 2,
+        "rate": 48000
+      }
+    ]
+  }
+}

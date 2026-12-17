@@ -1,0 +1,227 @@
+{
+  "file": "dist/ПУШ.html",
+  "bytes": 40151867,
+  "sha256": "bafa3166eee2a334a00ca9cb0f4ab5cc781191482b197fffd83011b7512e965a",
+  "media": {
+    "fonts/cormorant-garamond-500-cyrillic.woff2": {
+      "bytes": 12920,
+      "sha256": "30aec8d9cdb4ea84534ffcd7c58b0f06069f63dc177b5aafd7438627dfe10fb8"
+    },
+    "fonts/cormorant-garamond-500-latin.woff2": {
+      "bytes": 23312,
+      "sha256": "8197bf53615ddc8c423f444c7f0eec63b7fa0ba093fcfbec60dfdd28429b0fc8"
+    },
+    "fonts/cormorant-garamond-600-cyrillic.woff2": {
+      "bytes": 13016,
+      "sha256": "012bad3c47fada69f033bab125a60357379d69080ecfd37282e636f8390c6bf9"
+    },
+    "fonts/cormorant-garamond-600-latin.woff2": {
+      "bytes": 23396,
+      "sha256": "ae062b6d5ae308e7edf61b28b07b9984bbb6e961b1f34d9b2c2f4389c33f21ea"
+    },
+    "fonts/manrope-500-cyrillic.woff2": {
+      "bytes": 7804,
+      "sha256": "e6c2487e01be3e979c0978cebe0a1c8f0d3f8be96451cd8b00fa45a8afc20cb8"
+    },
+    "fonts/manrope-500-latin.woff2": {
+      "bytes": 14336,
+      "sha256": "cd98ce1a554099df550ee3dc19f2919b405c3257c378b9787fd8fd99829f2ab5"
+    },
+    "fonts/manrope-600-cyrillic.woff2": {
+      "bytes": 7836,
+      "sha256": "f34d1731a8a61c78671308753c3be521a4946955e3bef48e80e370cab62dd8f7"
+    },
+    "fonts/manrope-600-latin.woff2": {
+      "bytes": 14352,
+      "sha256": "42f57bf19e3306e11323d76f19811eaf3cd20998220e0004e41bb208e4c048ff"
+    },
+    "fonts/old-standard-tt-400-cyrillic.woff2": {
+      "bytes": 14532,
+      "sha256": "49d5afd6386bf3f22660a6a7633c70505c5011dc8a1ab7ff5da1515604028a36"
+    },
+    "fonts/old-standard-tt-400-latin.woff2": {
+      "bytes": 23676,
+      "sha256": "52d24e5960257c67b198c2e9098fc9663dbced0e0e2fc3f305987cdfa350caaf"
+    },
+    "interface/hud.webp": {
+      "bytes": 165904,
+      "sha256": "fe2525870b3acd78390dd71a4e9c5be8c2afaae5babed64ee1f5a38e0947283c"
+    },
+    "interface/maya.mp4": {
+      "bytes": 734003,
+      "sha256": "32ced88005171ddb028a0511940e840ac3f76b69932c1f68444df36e67676503"
+    },
+    "interface/title.webp": {
+      "bytes": 280562,
+      "sha256": "f21d79eba452cbca8e0a19f2c3f8a1fb1ff764518ac7a77fb9508f1bc6a80d1f"
+    },
+    "interface/vera.mp4": {
+      "bytes": 1268344,
+      "sha256": "8b5fd4c2aef3f44c0c68b69bfc0425deed6d4fd22b8bc36959dd45259e3152b3"
+    },
+    "interface/yan.mp4": {
+      "bytes": 1277730,
+      "sha256": "1e6365889491f65cba39bb2e9e2368fcb88ad1926accd08f83ec9a67f5857a34"
+    },
+    "models/Bell.glb": {
+      "bytes": 679576,
+      "sha256": "7d040e6f6b5cfce128b43da3814cc790463cd8c16ddac67bab99d1a5d5c8bb37"
+    },
+    "models/Mace.glb": {
+      "bytes": 109772,
+      "sha256": "ffaf38b106b69c4d6394724757b0afe8004ff0108b873c0f953f38a5dce38e52"
+    },
+    "models/Shard.glb": {
+      "bytes": 51976,
+      "sha256": "e04ffd45c13079d163bbbc7c44f5ad995cf8859f3246e09de07ebee341c4e7ba"
+    },
+    "models/Staff.glb": {
+      "bytes": 187648,
+      "sha256": "27596b1443bd4fd6de236a559fd00ae8e47951cfbb1a63a4813c438e7eb6f11e"
+    },
+    "models/Vault.glb": {
+      "bytes": 347052,
+      "sha256": "18c1efd1e5b9add9959191369350d818575c4442cee19b051cd63b4196b931de"
+    },
+    "models/Wheel.glb": {
+      "bytes": 82348,
+      "sha256": "17ff0bc8d891b6705550b966fea39fe4ce974fbd893debecb0cd41ccfb8ac77b"
+    },
+    "models/coat.zz": {
+      "bytes": 801215,
+      "sha256": "16c9b411f78275099fb7e3c8033929f82734ff5f0f6a5216a16be7768c06d449"
+    },
+    "music/echo.mp3": {
+      "bytes": 961350,
+      "sha256": "079324be2d8cc20a43bdcefdb751a58b6905dad3b26b4478148897fa61ff5fd6"
+    },
+    "music/snow.mp3": {
+      "bytes": 1201154,
+      "sha256": "7647d7e318471510d9e6df2231706ae7d164977a055b963e5ce80f96dcae0584"
+    },
+    "music/vigil.mp3": {
+      "bytes": 961350,
+      "sha256": "825f0be1784088682ff316ee4dc52ccb95fbfa398f1fadd16a28af84dc80a4a1"
+    },
+    "sky/dusk.zz": {
+      "bytes": 1044798,
+      "sha256": "0f7c7d1d54784ff08c9578826f10f96be789d87846ab8e429be49fa22c3714fe"
+    },
+    "sky/pine.webp": {
+      "bytes": 168834,
+      "sha256": "4f030b2c03ccda15e5ca076a15de46d6a5a7d1a6af036b329cdd8d334d8d7767"
+    },
+    "sky/range.webp": {
+      "bytes": 451562,
+      "sha256": "ff89d16dc5c6add0dfdab2b76a0675c5a277783ad04694b2c3be8bcb8e2d0750"
+    },
+    "sky/skyfield.zz": {
+      "bytes": 2876531,
+      "sha256": "67460f41cefde616a1a7c662e85bd85735ddd99b8c1db10252a8fee20025423e"
+    },
+    "surface/bark-n.webp": {
+      "bytes": 335086,
+      "sha256": "2df744368641f0ab044d46af088caf617caee9ba5f46b89d106e6f5e45a46a30"
+    },
+    "surface/bark.webp": {
+      "bytes": 128742,
+      "sha256": "7a7a333bfd6c8e381a296f2a5737d71fbc0c32f168ee327dcd3cf7f68adea964"
+    },
+    "surface/flagstone-nh.webp": {
+      "bytes": 1514736,
+      "sha256": "ce69310ea05d486231dcba9f5a71e4bed440b34f606f4f9e28c244788632979c"
+    },
+    "surface/flagstone.webp": {
+      "bytes": 1398472,
+      "sha256": "d405a4df8ea8bceff4bb1a48a3f6d8f46be9668a4df1ed004d95d8fa1a637494"
+    },
+    "surface/hide-n.webp": {
+      "bytes": 342626,
+      "sha256": "99f0b51adcbb838649e1cafdee36d3f0f723d9b646793378c4474cb8bf90813f"
+    },
+    "surface/hide.webp": {
+      "bytes": 185148,
+      "sha256": "6e6da17a16ab1d64a097ce8beb30ecb13e40ef9cde9e172230e74981572c94ba"
+    },
+    "surface/ice-nh.webp": {
+      "bytes": 506984,
+      "sha256": "06d611067652e0bad145ff169a3529dd0a8109d07909ef5539a0f60448a4140c"
+    },
+    "surface/ice.webp": {
+      "bytes": 326852,
+      "sha256": "c4bb52a053b2a11e91168cb8c854a3efd89ccbf1764616175dbbab9815a570fc"
+    },
+    "surface/iron-n.webp": {
+      "bytes": 96646,
+      "sha256": "1a6fa5d76768f1d62dc40896a3820abaa77de0e5041551e8e5ac9755948b531d"
+    },
+    "surface/iron.webp": {
+      "bytes": 158460,
+      "sha256": "c40f2def9f52aa387c1493c5e5ced55d2172b99156bb442dc85163817f67449e"
+    },
+    "surface/powder-nh.webp": {
+      "bytes": 565092,
+      "sha256": "f46439e87504f850256cabead4061e91af87e7935dc1c3d8cb93fb503bc28949"
+    },
+    "surface/powder.webp": {
+      "bytes": 97998,
+      "sha256": "a48998121d120cc1b834a7d73932e497ca3464caf202e8dd0349bdfd06bc6d8d"
+    },
+    "surface/red-n.webp": {
+      "bytes": 89742,
+      "sha256": "5c612a53b04bcd716b7e8414db428d3916b6ac95ed2dfa6c03b82a76af11d1b4"
+    },
+    "surface/red.webp": {
+      "bytes": 130754,
+      "sha256": "596635debfc5f35e8c31d8b6f8fdf4c2278bb74111d9a1ca04601d914c52072a"
+    },
+    "surface/rock-n.webp": {
+      "bytes": 187180,
+      "sha256": "96a1a07eeea3d1892e49a7d7691f30dfd621a8f8a28c74125ba469bba8598d67"
+    },
+    "surface/rock.webp": {
+      "bytes": 282962,
+      "sha256": "fbdb64967c2bf865d7653d65eaa465360099a20a81613bda1b04d7800084605b"
+    },
+    "surface/silk-n.webp": {
+      "bytes": 299474,
+      "sha256": "0ee5c8577346e8a24d40af075893deb8003fb1aaf982b15b26692631eaccae76"
+    },
+    "surface/silk.webp": {
+      "bytes": 24966,
+      "sha256": "da6d5c8c4f74abf33bf07d88a3093cefb4e8de6b77c778d4024bc7d69a2f4b02"
+    },
+    "surface/snow-nh.webp": {
+      "bytes": 2827106,
+      "sha256": "25e6ce74d633a568b2e7991d4e6e39bd3b942bcf7af8948077050d6dd74274d7"
+    },
+    "surface/snow.webp": {
+      "bytes": 659482,
+      "sha256": "1c1087528898eb841a93191991ec4589aa084bb0bbf624bbfa26a6e22ec6f0d3"
+    },
+    "surface/tracks-nh.webp": {
+      "bytes": 2969330,
+      "sha256": "b72aa5bce304a7ac74a63f12a4e4caeda5393b4ff9081b02362492f3ea817e8b"
+    },
+    "surface/tracks.webp": {
+      "bytes": 1167536,
+      "sha256": "c8ad511a908f788ef7fbab6a42f06cc6d41dedd5dd869a8a9c4445ff215cfd88"
+    },
+    "surface/wall-n.webp": {
+      "bytes": 396284,
+      "sha256": "31b46b50cea5715967a7b6319ebee36d1a00ec5b7cec4c20f44eeb3a3e980d3d"
+    },
+    "surface/wall.webp": {
+      "bytes": 364042,
+      "sha256": "e1dcf6bb15bb7d1079b1cec24af8074ef25e45b78b8083c8f3c41a66ba551224"
+    },
+    "surface/wood-n.webp": {
+      "bytes": 329144,
+      "sha256": "0cfc7717b398d7d2164b5bd4f79ab65a02b4c21c3d630ca3d891c801794c1c8e"
+    },
+    "surface/wood.webp": {
+      "bytes": 244646,
+      "sha256": "ceb7b37900e02933f3b8ff10f808251b3acdcf7c56cd428d580e32e444c60412"
+    }
+  }
+}

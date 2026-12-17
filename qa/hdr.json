@@ -1,0 +1,203 @@
+{
+  "w": 960,
+  "h": 540,
+  "fps": 10,
+  "q": 4,
+  "scan": true,
+  "frames": 587,
+  "texels": 708485520,
+  "samples": [
+    {
+      "scene": "return",
+      "frame": 19,
+      "status": {
+        "view": "fight",
+        "hero": 2,
+        "frame": 523,
+        "at": 8.533,
+        "state": "idle",
+        "action": "light",
+        "hp": 110,
+        "push": 4250,
+        "flips": 0
+      },
+      "other": [
+        {
+          "key": "surface",
+          "w": 960,
+          "h": 540,
+          "frame": 19,
+          "count": 0,
+          "bounds": [],
+          "bright": 41.71875,
+          "negative": -0.167236328125,
+          "detail": []
+        },
+        {
+          "key": "low",
+          "w": 120,
+          "h": 68,
+          "frame": 19,
+          "count": 0,
+          "bounds": [],
+          "bright": 7.81640625,
+          "negative": 0,
+          "detail": []
+        },
+        {
+          "key": "graded",
+          "w": 960,
+          "h": 540,
+          "frame": 19,
+          "count": 0,
+          "bounds": [],
+          "bright": 1.0205078125,
+          "negative": 0,
+          "detail": []
+        },
+        {
+          "key": "ao",
+          "w": 480,
+          "h": 270,
+          "frame": 19,
+          "count": 0,
+          "bounds": [],
+          "bright": 141,
+          "negative": 0,
+          "detail": []
+        },
+        {
+          "key": "veil",
+          "w": 240,
+          "h": 135,
+          "frame": 19,
+          "count": 0,
+          "bounds": [],
+          "bright": 0.09893798828125,
+          "negative": 0,
+          "detail": []
+        }
+      ]
+    },
+    {
+      "scene": "collision",
+      "frame": 42,
+      "status": {
+        "view": "fight",
+        "hero": 0,
+        "frame": 7170,
+        "at": 114.717,
+        "state": "flat",
+        "action": "light",
+        "hp": 150,
+        "push": 1939,
+        "flips": 0
+      },
+      "other": [
+        {
+          "key": "surface",
+          "w": 960,
+          "h": 540,
+          "frame": 42,
+          "count": 0,
+          "bounds": [],
+          "bright": 5.625,
+          "negative": -0.1473388671875,
+          "detail": []
+        },
+        {
+          "key": "low",
+          "w": 120,
+          "h": 68,
+          "frame": 42,
+          "count": 0,
+          "bounds": [],
+          "bright": 0.457763671875,
+          "negative": 0,
+          "detail": []
+        },
+        {
+          "key": "graded",
+          "w": 960,
+          "h": 540,
+          "frame": 42,
+          "count": 0,
+          "bounds": [],
+          "bright": 0.9599609375,
+          "negative": 0,
+          "detail": []
+        },
+        {
+          "key": "ao",
+          "w": 480,
+          "h": 270,
+          "frame": 42,
+          "count": 0,
+          "bounds": [],
+          "bright": 141,
+          "negative": 0,
+          "detail": []
+        },
+        {
+          "key": "veil",
+          "w": 240,
+          "h": 135,
+          "frame": 42,
+          "count": 0,
+          "bounds": [],
+          "bright": 0.1220703125,
+          "negative": 0,
+          "detail": []
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "history": {
+    "roof": {
+      "frames": 58,
+      "bad": 0
+    },
+    "lineup": {
+      "frames": 66,
+      "bad": 0
+    },
+    "incoming": {
+      "frames": 40,
+      "bad": 0
+    },
+    "counter": {
+      "frames": 45,
+      "bad": 0
+    },
+    "paper": {
+      "frames": 42,
+      "bad": 0
+    },
+    "fan": {
+      "frames": 26,
+      "bad": 0
+    },
+    "return": {
+      "frames": 49,
+      "bad": 0
+    },
+    "pair": {
+      "frames": 36,
+      "bad": 0
+    },
+    "bell": {
+      "frames": 115,
+      "bad": 0
+    },
+    "collision": {
+      "frames": 71,
+      "bad": 0
+    },
+    "close": {
+      "frames": 39,
+      "bad": 0
+    }
+  },
+  "overrides": []
+}

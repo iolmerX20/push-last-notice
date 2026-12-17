@@ -1,0 +1,74 @@
+[
+  {
+    "id": 0,
+    "file": "media/interface/vera.mp4",
+    "bytes": 1268344,
+    "sha256": "8b5fd4c2aef3f44c0c68b69bfc0425deed6d4fd22b8bc36959dd45259e3152b3",
+    "fps": 30,
+    "len": 4.4,
+    "frames": 132,
+    "w": 640,
+    "h": 360,
+    "score": {
+      "dmg": 111,
+      "taken": 0,
+      "parries": 1,
+      "flips": 0,
+      "binds": 0,
+      "returns": 0,
+      "dodges": 0
+    },
+    "t": 5.050000000000041,
+    "health": 150,
+    "cap": 150,
+    "b": "dazed"
+  },
+  {
+    "id": 1,
+    "file": "media/interface/yan.mp4",
+    "bytes": 1277730,
+    "sha256": "1e6365889491f65cba39bb2e9e2368fcb88ad1926accd08f83ec9a67f5857a34",
+    "fps": 30,
+    "len": 4.4,
+    "frames": 132,
+    "w": 640,
+    "h": 360,
+    "score": {
+      "dmg": 56,
+      "taken": 0,
+      "parries": 0,
+      "flips": 0,
+      "binds": 1,
+      "returns": 0,
+      "dodges": 0
+    },
+    "t": 4.850000000000031,
+    "health": 95,
+    "cap": 95,
+    "b": "idle"
+  },
+  {
+    "id": 2,
+    "file": "media/interface/maya.mp4",
+    "bytes": 734003,
+    "sha256": "32ced88005171ddb028a0511940e840ac3f76b69932c1f68444df36e67676503",
+    "fps": 30,
+    "len": 4.4,
+    "frames": 132,
+    "w": 640,
+    "h": 360,
+    "score": {
+      "dmg": 66,
+      "taken": 0,
+      "parries": 0,
+      "flips": 0,
+      "binds": 0,
+      "returns": 3,
+      "dodges": 0
+    },
+    "t": 3.9166666666666554,
+    "health": 110,
+    "cap": 110,
+    "b": "idle"
+  }
+]

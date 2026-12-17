@@ -1,0 +1,8 @@
+node_modules/
+.cache/
+.DS_Store
+.codex-attachments/
+*.blend[0-9]
+qa/tmp/
+dist/
+

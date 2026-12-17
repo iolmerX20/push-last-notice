@@ -1,0 +1,292 @@
+{
+  "chrome": {
+    "engine": "chrome",
+    "version": "159.0.8154.59",
+    "source": "344b30bc5c9371bd86692c4f68f7fbc58fe3ddaf4388dbd9eb6116a3160fa79e",
+    "output": "0f7c7d1d54784ff08c9578826f10f96be789d87846ab8e429be49fa22c3714fe",
+    "width": 1152,
+    "height": 648,
+    "images": [
+      {
+        "id": 0,
+        "frame": 62,
+        "q": 1,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 6.4736097,
+          "max": 71,
+          "differ": 1744722
+        }
+      },
+      {
+        "id": 0,
+        "frame": 190,
+        "q": 2,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 6.5495736,
+          "max": 81,
+          "differ": 1559340
+        }
+      },
+      {
+        "id": 0,
+        "frame": 253,
+        "q": 0,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 7.6350633,
+          "max": 94,
+          "differ": 1721700
+        }
+      },
+      {
+        "id": 1,
+        "frame": 62,
+        "q": 1,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 6.2808267,
+          "max": 83,
+          "differ": 1744575
+        }
+      },
+      {
+        "id": 1,
+        "frame": 190,
+        "q": 2,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 6.411038,
+          "max": 79,
+          "differ": 1558395
+        }
+      },
+      {
+        "id": 1,
+        "frame": 253,
+        "q": 0,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 4.3193661,
+          "max": 81,
+          "differ": 1668415
+        }
+      },
+      {
+        "id": 2,
+        "frame": 62,
+        "q": 1,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 6.3402095,
+          "max": 83,
+          "differ": 1744818
+        }
+      },
+      {
+        "id": 2,
+        "frame": 190,
+        "q": 2,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 6.4831972,
+          "max": 75,
+          "differ": 1556569
+        }
+      },
+      {
+        "id": 2,
+        "frame": 253,
+        "q": 0,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 4.3372677,
+          "max": 94,
+          "differ": 1679682
+        }
+      }
+    ]
+  },
+  "webkit": {
+    "engine": "webkit",
+    "version": "27.2",
+    "source": "344b30bc5c9371bd86692c4f68f7fbc58fe3ddaf4388dbd9eb6116a3160fa79e",
+    "output": "0f7c7d1d54784ff08c9578826f10f96be789d87846ab8e429be49fa22c3714fe",
+    "width": 1152,
+    "height": 648,
+    "images": [
+      {
+        "id": 0,
+        "frame": 62,
+        "q": 1,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 6.4735367,
+          "max": 71,
+          "differ": 1744692
+        }
+      },
+      {
+        "id": 0,
+        "frame": 190,
+        "q": 2,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 6.5497812,
+          "max": 81,
+          "differ": 1559333
+        }
+      },
+      {
+        "id": 0,
+        "frame": 253,
+        "q": 0,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 7.6350684,
+          "max": 94,
+          "differ": 1721684
+        }
+      },
+      {
+        "id": 1,
+        "frame": 62,
+        "q": 1,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 6.2807728,
+          "max": 83,
+          "differ": 1744547
+        }
+      },
+      {
+        "id": 1,
+        "frame": 190,
+        "q": 2,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 6.4111043,
+          "max": 79,
+          "differ": 1558400
+        }
+      },
+      {
+        "id": 1,
+        "frame": 253,
+        "q": 0,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 4.3193976,
+          "max": 81,
+          "differ": 1668429
+        }
+      },
+      {
+        "id": 2,
+        "frame": 62,
+        "q": 1,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 6.340119,
+          "max": 83,
+          "differ": 1744784
+        }
+      },
+      {
+        "id": 2,
+        "frame": 190,
+        "q": 2,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 6.4833355,
+          "max": 75,
+          "differ": 1556565
+        }
+      },
+      {
+        "id": 2,
+        "frame": 253,
+        "q": 0,
+        "prefilter": {
+          "mean": 0,
+          "max": 0,
+          "differ": 0
+        },
+        "black": {
+          "mean": 4.3373484,
+          "max": 94,
+          "differ": 1679689
+        }
+      }
+    ]
+  }
+}

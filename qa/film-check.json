@@ -1,0 +1,399 @@
+{
+  "sha256": "9996a6b0cbefc2055dab2575d91b7f0d6de47cdec8036f581a704b1b9092a7b1",
+  "decode": {
+    "frames": 1759,
+    "peak": -3.3,
+    "mean": -19,
+    "extendedDarkness": false,
+    "codecs": [
+      "H.264",
+      "AAC Stereo"
+    ]
+  },
+  "chrome": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 58.633333,
+    "version": "159.0.8154.59",
+    "frames": [
+      {
+        "scene": "roof",
+        "frame": 62,
+        "presented": 2.06667,
+        "waitMs": 63,
+        "meanRGBError": 1.601,
+        "brightness": 78
+      },
+      {
+        "scene": "roof",
+        "frame": 158,
+        "presented": 5.26667,
+        "waitMs": 137,
+        "meanRGBError": 1.321,
+        "brightness": 76.7
+      },
+      {
+        "scene": "lineup",
+        "frame": 223,
+        "presented": 7.43333,
+        "waitMs": 208,
+        "meanRGBError": 1.369,
+        "brightness": 49.6
+      },
+      {
+        "scene": "lineup",
+        "frame": 288,
+        "presented": 9.6,
+        "waitMs": 46,
+        "meanRGBError": 1.371,
+        "brightness": 50.2
+      },
+      {
+        "scene": "lineup",
+        "frame": 357,
+        "presented": 11.9,
+        "waitMs": 106,
+        "meanRGBError": 1.363,
+        "brightness": 49.2
+      },
+      {
+        "scene": "incoming",
+        "frame": 447,
+        "presented": 14.9,
+        "waitMs": 76,
+        "meanRGBError": 1.467,
+        "brightness": 125.9
+      },
+      {
+        "scene": "incoming",
+        "frame": 479,
+        "presented": 15.96667,
+        "waitMs": 88,
+        "meanRGBError": 1.764,
+        "brightness": 112.6
+      },
+      {
+        "scene": "counter",
+        "frame": 546,
+        "presented": 18.2,
+        "waitMs": 57,
+        "meanRGBError": 1.927,
+        "brightness": 107.5
+      },
+      {
+        "scene": "counter",
+        "frame": 581,
+        "presented": 19.36667,
+        "waitMs": 46,
+        "meanRGBError": 1.776,
+        "brightness": 121.4
+      },
+      {
+        "scene": "paper",
+        "frame": 661,
+        "presented": 22.03333,
+        "waitMs": 36,
+        "meanRGBError": 1.595,
+        "brightness": 115.5
+      },
+      {
+        "scene": "paper",
+        "frame": 695,
+        "presented": 23.16667,
+        "waitMs": 73,
+        "meanRGBError": 1.846,
+        "brightness": 120.8
+      },
+      {
+        "scene": "fan",
+        "frame": 786,
+        "presented": 26.2,
+        "waitMs": 43,
+        "meanRGBError": 2.01,
+        "brightness": 114.5
+      },
+      {
+        "scene": "return",
+        "frame": 888,
+        "presented": 29.6,
+        "waitMs": 46,
+        "meanRGBError": 1.672,
+        "brightness": 119.2
+      },
+      {
+        "scene": "return",
+        "frame": 917,
+        "presented": 30.56667,
+        "waitMs": 78,
+        "meanRGBError": 1.539,
+        "brightness": 132.5
+      },
+      {
+        "scene": "pair",
+        "frame": 1016,
+        "presented": 33.86667,
+        "waitMs": 46,
+        "meanRGBError": 1.83,
+        "brightness": 125.9
+      },
+      {
+        "scene": "bell",
+        "frame": 1119,
+        "presented": 37.3,
+        "waitMs": 40,
+        "meanRGBError": 1.524,
+        "brightness": 126.5
+      },
+      {
+        "scene": "bell",
+        "frame": 1212,
+        "presented": 40.4,
+        "waitMs": 48,
+        "meanRGBError": 2.783,
+        "brightness": 75.7
+      },
+      {
+        "scene": "bell",
+        "frame": 1223,
+        "presented": 40.76667,
+        "waitMs": 4,
+        "meanRGBError": 2.574,
+        "brightness": 102.5
+      },
+      {
+        "scene": "bell",
+        "frame": 1404,
+        "presented": 46.8,
+        "waitMs": 48,
+        "meanRGBError": 1.998,
+        "brightness": 122.1
+      },
+      {
+        "scene": "collision",
+        "frame": 1518,
+        "presented": 50.6,
+        "waitMs": 46,
+        "meanRGBError": 1.631,
+        "brightness": 127.1
+      },
+      {
+        "scene": "collision",
+        "frame": 1555,
+        "presented": 51.83333,
+        "waitMs": 75,
+        "meanRGBError": 1.572,
+        "brightness": 137.4
+      },
+      {
+        "scene": "collision",
+        "frame": 1602,
+        "presented": 53.4,
+        "waitMs": 108,
+        "meanRGBError": 1.859,
+        "brightness": 115.4
+      },
+      {
+        "scene": "close",
+        "frame": 1703,
+        "presented": 56.76667,
+        "waitMs": 59,
+        "meanRGBError": 1.651,
+        "brightness": 75.5
+      }
+    ],
+    "maxError": 2.783
+  },
+  "webkit": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 58.63333333333333,
+    "version": "27.2",
+    "frames": [
+      {
+        "scene": "roof",
+        "frame": 62,
+        "presented": 2.06667,
+        "waitMs": 38,
+        "meanRGBError": 1.166,
+        "brightness": 76.9
+      },
+      {
+        "scene": "roof",
+        "frame": 158,
+        "presented": 5.26667,
+        "waitMs": 54,
+        "meanRGBError": 1.086,
+        "brightness": 75.8
+      },
+      {
+        "scene": "lineup",
+        "frame": 223,
+        "presented": 7.43333,
+        "waitMs": 34,
+        "meanRGBError": 1.218,
+        "brightness": 48.9
+      },
+      {
+        "scene": "lineup",
+        "frame": 288,
+        "presented": 9.6,
+        "waitMs": 31,
+        "meanRGBError": 1.168,
+        "brightness": 49.5
+      },
+      {
+        "scene": "lineup",
+        "frame": 357,
+        "presented": 11.9,
+        "waitMs": 38,
+        "meanRGBError": 1.163,
+        "brightness": 48.5
+      },
+      {
+        "scene": "incoming",
+        "frame": 447,
+        "presented": 14.9,
+        "waitMs": 52,
+        "meanRGBError": 1.253,
+        "brightness": 125.1
+      },
+      {
+        "scene": "incoming",
+        "frame": 479,
+        "presented": 15.96667,
+        "waitMs": 32,
+        "meanRGBError": 1.491,
+        "brightness": 111.7
+      },
+      {
+        "scene": "counter",
+        "frame": 546,
+        "presented": 18.2,
+        "waitMs": 47,
+        "meanRGBError": 1.571,
+        "brightness": 106.4
+      },
+      {
+        "scene": "counter",
+        "frame": 581,
+        "presented": 19.36667,
+        "waitMs": 47,
+        "meanRGBError": 1.424,
+        "brightness": 120.3
+      },
+      {
+        "scene": "paper",
+        "frame": 661,
+        "presented": 22.03333,
+        "waitMs": 47,
+        "meanRGBError": 1.403,
+        "brightness": 114.6
+      },
+      {
+        "scene": "paper",
+        "frame": 695,
+        "presented": 23.16667,
+        "waitMs": 31,
+        "meanRGBError": 1.51,
+        "brightness": 119.8
+      },
+      {
+        "scene": "fan",
+        "frame": 786,
+        "presented": 26.2,
+        "waitMs": 34,
+        "meanRGBError": 1.483,
+        "brightness": 113.2
+      },
+      {
+        "scene": "return",
+        "frame": 888,
+        "presented": 29.6,
+        "waitMs": 47,
+        "meanRGBError": 1.372,
+        "brightness": 118.2
+      },
+      {
+        "scene": "return",
+        "frame": 917,
+        "presented": 30.56667,
+        "waitMs": 28,
+        "meanRGBError": 1.307,
+        "brightness": 131.6
+      },
+      {
+        "scene": "pair",
+        "frame": 1016,
+        "presented": 33.86667,
+        "waitMs": 48,
+        "meanRGBError": 1.504,
+        "brightness": 124.8
+      },
+      {
+        "scene": "bell",
+        "frame": 1119,
+        "presented": 37.3,
+        "waitMs": 46,
+        "meanRGBError": 1.374,
+        "brightness": 125.6
+      },
+      {
+        "scene": "bell",
+        "frame": 1212,
+        "presented": 40.4,
+        "waitMs": 32,
+        "meanRGBError": 1.363,
+        "brightness": 73.3
+      },
+      {
+        "scene": "bell",
+        "frame": 1223,
+        "presented": 40.76667,
+        "waitMs": 13,
+        "meanRGBError": 1.427,
+        "brightness": 100.6
+      },
+      {
+        "scene": "bell",
+        "frame": 1404,
+        "presented": 46.8,
+        "waitMs": 46,
+        "meanRGBError": 1.334,
+        "brightness": 120.7
+      },
+      {
+        "scene": "collision",
+        "frame": 1518,
+        "presented": 50.6,
+        "waitMs": 31,
+        "meanRGBError": 1.351,
+        "brightness": 126.2
+      },
+      {
+        "scene": "collision",
+        "frame": 1555,
+        "presented": 51.83333,
+        "waitMs": 32,
+        "meanRGBError": 1.318,
+        "brightness": 136.5
+      },
+      {
+        "scene": "collision",
+        "frame": 1602,
+        "presented": 53.4,
+        "waitMs": 50,
+        "meanRGBError": 1.326,
+        "brightness": 114.1
+      },
+      {
+        "scene": "close",
+        "frame": 1703,
+        "presented": 56.76667,
+        "waitMs": 47,
+        "meanRGBError": 1.117,
+        "brightness": 74.3
+      }
+    ],
+    "maxError": 1.571
+  }
+}

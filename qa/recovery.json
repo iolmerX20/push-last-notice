@@ -1,0 +1,19 @@
+{
+  "sha256": "bafa3166eee2a334a00ca9cb0f4ab5cc781191482b197fffd83011b7512e965a",
+  "browser": "159.0.8154.59",
+  "sink": "Chrome virtual output",
+  "warning": true,
+  "automaticResume": true,
+  "retry": true,
+  "muteAndResume": true,
+  "last": [
+    [
+      "closed",
+      0.8053333333333333
+    ],
+    [
+      "running",
+      0.5333333333333333
+    ]
+  ]
+}

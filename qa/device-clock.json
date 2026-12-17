@@ -1,0 +1,105 @@
+{
+  "chrome": [
+    {
+      "version": "159.0.8154.59",
+      "sink": "default",
+      "elapsed": 0,
+      "rate": 48000,
+      "stamps": [
+        {
+          "ms": 483,
+          "clock": 0.005333333333333333,
+          "state": "running"
+        },
+        {
+          "ms": 966,
+          "clock": 0.005333333333333333,
+          "state": "running"
+        },
+        {
+          "ms": 1448,
+          "clock": 0.005333333333333333,
+          "state": "running"
+        },
+        {
+          "ms": 1931,
+          "clock": 0.005333333333333333,
+          "state": "running"
+        },
+        {
+          "ms": 2413,
+          "clock": 0.005333333333333333,
+          "state": "running"
+        }
+      ]
+    },
+    {
+      "version": "159.0.8154.59",
+      "sink": "virtual",
+      "elapsed": 1.9306666666666665,
+      "rate": 48000,
+      "stamps": [
+        {
+          "ms": 481,
+          "clock": 0.49066666666666664,
+          "state": "running"
+        },
+        {
+          "ms": 964,
+          "clock": 0.976,
+          "state": "running"
+        },
+        {
+          "ms": 1446,
+          "clock": 1.456,
+          "state": "running"
+        },
+        {
+          "ms": 1929,
+          "clock": 1.936,
+          "state": "running"
+        },
+        {
+          "ms": 2411,
+          "clock": 2.421333333333333,
+          "state": "running"
+        }
+      ]
+    }
+  ],
+  "webkit": [
+    {
+      "version": "27.2",
+      "sink": "default",
+      "elapsed": 0,
+      "rate": 48000,
+      "stamps": [
+        {
+          "ms": 480,
+          "clock": 0,
+          "state": "running"
+        },
+        {
+          "ms": 962,
+          "clock": 0,
+          "state": "running"
+        },
+        {
+          "ms": 1443,
+          "clock": 0,
+          "state": "running"
+        },
+        {
+          "ms": 1923,
+          "clock": 0,
+          "state": "running"
+        },
+        {
+          "ms": 2404,
+          "clock": 0,
+          "state": "running"
+        }
+      ]
+    }
+  ]
+}

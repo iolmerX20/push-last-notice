@@ -1,0 +1,21 @@
+Environment and surface inputs
+Poly Haven, CC0 1.0, https://polyhaven.com/license
+
+https://polyhaven.com/a/snow_01
+https://polyhaven.com/a/snow_02
+https://polyhaven.com/a/snow_03
+https://polyhaven.com/a/snow_floor
+https://polyhaven.com/a/snow_field
+https://polyhaven.com/a/stone_tiles_02
+https://polyhaven.com/a/japanese_stone_wall
+https://polyhaven.com/a/red_plaster_weathered
+https://polyhaven.com/a/rock_wall_02
+https://polyhaven.com/a/rough_wood
+https://polyhaven.com/a/japanese_cedar_bark
+https://polyhaven.com/a/rusty_metal_03
+https://polyhaven.com/a/brown_leather
+https://polyhaven.com/a/quatrefoil_jacquard_fabric
+
+The mountain backdrop, branch texture, calligraphic title and HUD icon sheet were created with OpenAI ImageGen.
+The in-engine previews, music, animation, costumes, architecture and models were produced for this game.
+

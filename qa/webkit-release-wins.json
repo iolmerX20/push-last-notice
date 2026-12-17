@@ -1,0 +1,1031 @@
+{
+  "engine": "webkit",
+  "browser": "27.2",
+  "hardware": "Apple M4 Pro",
+  "sha256": "bafa3166eee2a334a00ca9cb0f4ab5cc781191482b197fffd83011b7512e965a",
+  "simulationHz": 30,
+  "drawEvery": 1,
+  "source": "self-contained file with network off",
+  "viewport": [
+    1280,
+    720
+  ],
+  "ratio": 1,
+  "tests": [
+    {
+      "id": 0,
+      "seed": 15871,
+      "trap": true,
+      "frames": 6084,
+      "score": {
+        "id": 0,
+        "seed": 15871,
+        "end": "won",
+        "clock": 195,
+        "seconds": 203,
+        "phase": 86,
+        "hp": 129,
+        "boss": 0,
+        "sips": 0,
+        "taken": 21,
+        "par": 34,
+        "bind": 0,
+        "seals": 0,
+        "flips": 9,
+        "off": 0,
+        "jump": 0,
+        "miss": 0,
+        "ghost": 0,
+        "total": 137,
+        "hidden": 0,
+        "long": 0
+      },
+      "commands": 532,
+      "rate": 1,
+      "stars": 5,
+      "tries": 1,
+      "elapsed": "03:15",
+      "testMs": 106739,
+      "marks": [
+        {
+          "tick": 150,
+          "view": "fight",
+          "boss": 4289,
+          "hp": 150,
+          "ms": 2666
+        },
+        {
+          "tick": 300,
+          "view": "fight",
+          "boss": 4016,
+          "hp": 150,
+          "ms": 2615
+        },
+        {
+          "tick": 450,
+          "view": "fight",
+          "boss": 3960,
+          "hp": 150,
+          "ms": 2516
+        },
+        {
+          "tick": 600,
+          "view": "fight",
+          "boss": 3904,
+          "hp": 150,
+          "ms": 2499
+        },
+        {
+          "tick": 750,
+          "view": "fight",
+          "boss": 3737,
+          "hp": 150,
+          "ms": 2501
+        },
+        {
+          "tick": 900,
+          "view": "fight",
+          "boss": 3653,
+          "hp": 150,
+          "ms": 2512
+        },
+        {
+          "tick": 1050,
+          "view": "fight",
+          "boss": 3486,
+          "hp": 150,
+          "ms": 2484
+        },
+        {
+          "tick": 1200,
+          "view": "fight",
+          "boss": 3319,
+          "hp": 150,
+          "ms": 2500
+        },
+        {
+          "tick": 1350,
+          "view": "fight",
+          "boss": 3235,
+          "hp": 150,
+          "ms": 2498
+        },
+        {
+          "tick": 1500,
+          "view": "fight",
+          "boss": 3151,
+          "hp": 150,
+          "ms": 2467
+        },
+        {
+          "tick": 1650,
+          "view": "fight",
+          "boss": 3067,
+          "hp": 150,
+          "ms": 2497
+        },
+        {
+          "tick": 1800,
+          "view": "fight",
+          "boss": 2900,
+          "hp": 150,
+          "ms": 2501
+        },
+        {
+          "tick": 1950,
+          "view": "fight",
+          "boss": 2844,
+          "hp": 150,
+          "ms": 2499
+        },
+        {
+          "tick": 2100,
+          "view": "fight",
+          "boss": 2677,
+          "hp": 150,
+          "ms": 2480
+        },
+        {
+          "tick": 2250,
+          "view": "fight",
+          "boss": 2565,
+          "hp": 150,
+          "ms": 2503
+        },
+        {
+          "tick": 2400,
+          "view": "fight",
+          "boss": 2509,
+          "hp": 150,
+          "ms": 2498
+        },
+        {
+          "tick": 2550,
+          "view": "fight",
+          "boss": 2342,
+          "hp": 150,
+          "ms": 2500
+        },
+        {
+          "tick": 2700,
+          "view": "fight",
+          "boss": 2203,
+          "hp": 150,
+          "ms": 2499
+        },
+        {
+          "tick": 2850,
+          "view": "fight",
+          "boss": 2175,
+          "hp": 150,
+          "ms": 2500
+        },
+        {
+          "tick": 3000,
+          "view": "fight",
+          "boss": 2175,
+          "hp": 150,
+          "ms": 2500
+        },
+        {
+          "tick": 3150,
+          "view": "fight",
+          "boss": 1930,
+          "hp": 150,
+          "ms": 2493
+        },
+        {
+          "tick": 3300,
+          "view": "fight",
+          "boss": 1795,
+          "hp": 150,
+          "ms": 2502
+        },
+        {
+          "tick": 3450,
+          "view": "fight",
+          "boss": 1711,
+          "hp": 150,
+          "ms": 2514
+        },
+        {
+          "tick": 3600,
+          "view": "fight",
+          "boss": 1621,
+          "hp": 150,
+          "ms": 2499
+        },
+        {
+          "tick": 3750,
+          "view": "fight",
+          "boss": 1520,
+          "hp": 150,
+          "ms": 2498
+        },
+        {
+          "tick": 3900,
+          "view": "fight",
+          "boss": 1430,
+          "hp": 150,
+          "ms": 2500
+        },
+        {
+          "tick": 4050,
+          "view": "fight",
+          "boss": 1357,
+          "hp": 150,
+          "ms": 2498
+        },
+        {
+          "tick": 4200,
+          "view": "fight",
+          "boss": 1284,
+          "hp": 150,
+          "ms": 2483
+        },
+        {
+          "tick": 4350,
+          "view": "fight",
+          "boss": 1194,
+          "hp": 150,
+          "ms": 2500
+        },
+        {
+          "tick": 4500,
+          "view": "fight",
+          "boss": 1110,
+          "hp": 150,
+          "ms": 2483
+        },
+        {
+          "tick": 4650,
+          "view": "fight",
+          "boss": 975,
+          "hp": 150,
+          "ms": 2499
+        },
+        {
+          "tick": 4800,
+          "view": "fight",
+          "boss": 891,
+          "hp": 150,
+          "ms": 2500
+        },
+        {
+          "tick": 4950,
+          "view": "fight",
+          "boss": 801,
+          "hp": 150,
+          "ms": 2515
+        },
+        {
+          "tick": 5100,
+          "view": "fight",
+          "boss": 617,
+          "hp": 150,
+          "ms": 2500
+        },
+        {
+          "tick": 5250,
+          "view": "fight",
+          "boss": 589,
+          "hp": 150,
+          "ms": 2498
+        },
+        {
+          "tick": 5400,
+          "view": "fight",
+          "boss": 426,
+          "hp": 129,
+          "ms": 2501
+        },
+        {
+          "tick": 5550,
+          "view": "fight",
+          "boss": 398,
+          "hp": 129,
+          "ms": 2516
+        },
+        {
+          "tick": 5700,
+          "view": "fight",
+          "boss": 235,
+          "hp": 129,
+          "ms": 2497
+        },
+        {
+          "tick": 5850,
+          "view": "fight",
+          "boss": 179,
+          "hp": 129,
+          "ms": 2500
+        },
+        {
+          "tick": 6000,
+          "view": "fight",
+          "boss": 44,
+          "hp": 129,
+          "ms": 2499
+        },
+        {
+          "tick": 6084,
+          "view": "ending",
+          "boss": 16,
+          "hp": 129,
+          "ms": 1399
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seed": 71249,
+      "trap": true,
+      "frames": 6972,
+      "score": {
+        "id": 1,
+        "seed": 71249,
+        "end": "won",
+        "clock": 227,
+        "seconds": 232,
+        "phase": 111,
+        "hp": 74,
+        "boss": 0,
+        "sips": 0,
+        "taken": 21,
+        "par": 0,
+        "bind": 18,
+        "seals": 0,
+        "flips": 8,
+        "off": 0,
+        "jump": 0,
+        "miss": 0,
+        "ghost": 0,
+        "total": 203,
+        "hidden": 0,
+        "long": 0
+      },
+      "commands": 514,
+      "rate": 3,
+      "stars": 5,
+      "tries": 2,
+      "elapsed": "03:46",
+      "testMs": 121399,
+      "marks": [
+        {
+          "tick": 150,
+          "view": "fight",
+          "boss": 4288,
+          "hp": 95,
+          "ms": 2490
+        },
+        {
+          "tick": 300,
+          "view": "fight",
+          "boss": 4232,
+          "hp": 95,
+          "ms": 2498
+        },
+        {
+          "tick": 450,
+          "view": "fight",
+          "boss": 4132,
+          "hp": 95,
+          "ms": 2485
+        },
+        {
+          "tick": 600,
+          "view": "fight",
+          "boss": 4010,
+          "hp": 95,
+          "ms": 2499
+        },
+        {
+          "tick": 750,
+          "view": "fight",
+          "boss": 3988,
+          "hp": 95,
+          "ms": 2499
+        },
+        {
+          "tick": 900,
+          "view": "fight",
+          "boss": 3866,
+          "hp": 95,
+          "ms": 2500
+        },
+        {
+          "tick": 1050,
+          "view": "fight",
+          "boss": 3822,
+          "hp": 95,
+          "ms": 2527
+        },
+        {
+          "tick": 1200,
+          "view": "fight",
+          "boss": 3702,
+          "hp": 95,
+          "ms": 2505
+        },
+        {
+          "tick": 1350,
+          "view": "fight",
+          "boss": 3614,
+          "hp": 95,
+          "ms": 2500
+        },
+        {
+          "tick": 1500,
+          "view": "fight",
+          "boss": 3514,
+          "hp": 95,
+          "ms": 2500
+        },
+        {
+          "tick": 1650,
+          "view": "fight",
+          "boss": 3492,
+          "hp": 95,
+          "ms": 2499
+        },
+        {
+          "tick": 1800,
+          "view": "fight",
+          "boss": 3348,
+          "hp": 95,
+          "ms": 2500
+        },
+        {
+          "tick": 1950,
+          "view": "fight",
+          "boss": 3250,
+          "hp": 95,
+          "ms": 2499
+        },
+        {
+          "tick": 2100,
+          "view": "fight",
+          "boss": 3138,
+          "hp": 95,
+          "ms": 2483
+        },
+        {
+          "tick": 2250,
+          "view": "fight",
+          "boss": 2984,
+          "hp": 95,
+          "ms": 2502
+        },
+        {
+          "tick": 2400,
+          "view": "fight",
+          "boss": 2940,
+          "hp": 95,
+          "ms": 2497
+        },
+        {
+          "tick": 2550,
+          "view": "fight",
+          "boss": 2862,
+          "hp": 95,
+          "ms": 2498
+        },
+        {
+          "tick": 2700,
+          "view": "fight",
+          "boss": 2674,
+          "hp": 95,
+          "ms": 2499
+        },
+        {
+          "tick": 2850,
+          "view": "fight",
+          "boss": 2618,
+          "hp": 95,
+          "ms": 2498
+        },
+        {
+          "tick": 3000,
+          "view": "fight",
+          "boss": 2484,
+          "hp": 95,
+          "ms": 2485
+        },
+        {
+          "tick": 3150,
+          "view": "fight",
+          "boss": 2342,
+          "hp": 95,
+          "ms": 2500
+        },
+        {
+          "tick": 3300,
+          "view": "fight",
+          "boss": 2242,
+          "hp": 95,
+          "ms": 2498
+        },
+        {
+          "tick": 3450,
+          "view": "fight",
+          "boss": 2198,
+          "hp": 95,
+          "ms": 2497
+        },
+        {
+          "tick": 3600,
+          "view": "fight",
+          "boss": 2142,
+          "hp": 95,
+          "ms": 2500
+        },
+        {
+          "tick": 3750,
+          "view": "fight",
+          "boss": 2008,
+          "hp": 95,
+          "ms": 2501
+        },
+        {
+          "tick": 3900,
+          "view": "fight",
+          "boss": 1950,
+          "hp": 95,
+          "ms": 2499
+        },
+        {
+          "tick": 4050,
+          "view": "fight",
+          "boss": 1878,
+          "hp": 95,
+          "ms": 2509
+        },
+        {
+          "tick": 4200,
+          "view": "fight",
+          "boss": 1765,
+          "hp": 95,
+          "ms": 2490
+        },
+        {
+          "tick": 4350,
+          "view": "fight",
+          "boss": 1615,
+          "hp": 95,
+          "ms": 2499
+        },
+        {
+          "tick": 4500,
+          "view": "fight",
+          "boss": 1579,
+          "hp": 95,
+          "ms": 2515
+        },
+        {
+          "tick": 4650,
+          "view": "fight",
+          "boss": 1507,
+          "hp": 95,
+          "ms": 2483
+        },
+        {
+          "tick": 4800,
+          "view": "fight",
+          "boss": 1351,
+          "hp": 95,
+          "ms": 2514
+        },
+        {
+          "tick": 4950,
+          "view": "fight",
+          "boss": 1307,
+          "hp": 95,
+          "ms": 2501
+        },
+        {
+          "tick": 5100,
+          "view": "fight",
+          "boss": 1199,
+          "hp": 95,
+          "ms": 2499
+        },
+        {
+          "tick": 5250,
+          "view": "fight",
+          "boss": 1121,
+          "hp": 95,
+          "ms": 2505
+        },
+        {
+          "tick": 5400,
+          "view": "fight",
+          "boss": 1013,
+          "hp": 95,
+          "ms": 2494
+        },
+        {
+          "tick": 5550,
+          "view": "fight",
+          "boss": 955,
+          "hp": 95,
+          "ms": 2499
+        },
+        {
+          "tick": 5700,
+          "view": "fight",
+          "boss": 855,
+          "hp": 95,
+          "ms": 2486
+        },
+        {
+          "tick": 5850,
+          "view": "fight",
+          "boss": 833,
+          "hp": 95,
+          "ms": 2444
+        },
+        {
+          "tick": 6000,
+          "view": "fight",
+          "boss": 670,
+          "hp": 95,
+          "ms": 2485
+        },
+        {
+          "tick": 6150,
+          "view": "fight",
+          "boss": 592,
+          "hp": 95,
+          "ms": 2500
+        },
+        {
+          "tick": 6300,
+          "view": "fight",
+          "boss": 484,
+          "hp": 95,
+          "ms": 2482
+        },
+        {
+          "tick": 6450,
+          "view": "fight",
+          "boss": 350,
+          "hp": 95,
+          "ms": 2502
+        },
+        {
+          "tick": 6600,
+          "view": "fight",
+          "boss": 250,
+          "hp": 74,
+          "ms": 2497
+        },
+        {
+          "tick": 6750,
+          "view": "fight",
+          "boss": 123,
+          "hp": 74,
+          "ms": 2516
+        },
+        {
+          "tick": 6900,
+          "view": "fight",
+          "boss": 43,
+          "hp": 74,
+          "ms": 2499
+        },
+        {
+          "tick": 6972,
+          "view": "ending",
+          "boss": 43,
+          "hp": 74,
+          "ms": 1181
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seed": 54982,
+      "trap": false,
+      "frames": 6122,
+      "score": {
+        "id": 2,
+        "seed": 54982,
+        "end": "won",
+        "clock": 199,
+        "seconds": 204,
+        "phase": 97,
+        "hp": 110,
+        "boss": 0,
+        "sips": 0,
+        "taken": 0,
+        "par": 0,
+        "bind": 0,
+        "seals": 123,
+        "flips": 0,
+        "off": 0,
+        "jump": 0,
+        "miss": 0,
+        "ghost": 0,
+        "total": 264,
+        "hidden": 0,
+        "long": 0
+      },
+      "commands": 539,
+      "rate": 5,
+      "stars": 5,
+      "tries": 1,
+      "elapsed": "03:19",
+      "testMs": 107073,
+      "marks": [
+        {
+          "tick": 150,
+          "view": "fight",
+          "boss": 4358,
+          "hp": 110,
+          "ms": 2486
+        },
+        {
+          "tick": 300,
+          "view": "fight",
+          "boss": 4184,
+          "hp": 110,
+          "ms": 2499
+        },
+        {
+          "tick": 450,
+          "view": "fight",
+          "boss": 4062,
+          "hp": 110,
+          "ms": 2500
+        },
+        {
+          "tick": 600,
+          "view": "fight",
+          "boss": 3954,
+          "hp": 110,
+          "ms": 2499
+        },
+        {
+          "tick": 750,
+          "view": "fight",
+          "boss": 3832,
+          "hp": 110,
+          "ms": 2502
+        },
+        {
+          "tick": 900,
+          "view": "fight",
+          "boss": 3738,
+          "hp": 110,
+          "ms": 2495
+        },
+        {
+          "tick": 1050,
+          "view": "fight",
+          "boss": 3630,
+          "hp": 110,
+          "ms": 2502
+        },
+        {
+          "tick": 1200,
+          "view": "fight",
+          "boss": 3522,
+          "hp": 110,
+          "ms": 2498
+        },
+        {
+          "tick": 1350,
+          "view": "fight",
+          "boss": 3414,
+          "hp": 110,
+          "ms": 2483
+        },
+        {
+          "tick": 1500,
+          "view": "fight",
+          "boss": 3320,
+          "hp": 110,
+          "ms": 2500
+        },
+        {
+          "tick": 1650,
+          "view": "fight",
+          "boss": 3212,
+          "hp": 110,
+          "ms": 2499
+        },
+        {
+          "tick": 1800,
+          "view": "fight",
+          "boss": 3076,
+          "hp": 110,
+          "ms": 2498
+        },
+        {
+          "tick": 1950,
+          "view": "fight",
+          "boss": 2982,
+          "hp": 110,
+          "ms": 2517
+        },
+        {
+          "tick": 2100,
+          "view": "fight",
+          "boss": 2860,
+          "hp": 110,
+          "ms": 2503
+        },
+        {
+          "tick": 2250,
+          "view": "fight",
+          "boss": 2752,
+          "hp": 110,
+          "ms": 2496
+        },
+        {
+          "tick": 2400,
+          "view": "fight",
+          "boss": 2658,
+          "hp": 110,
+          "ms": 2498
+        },
+        {
+          "tick": 2550,
+          "view": "fight",
+          "boss": 2536,
+          "hp": 110,
+          "ms": 2499
+        },
+        {
+          "tick": 2700,
+          "view": "fight",
+          "boss": 2428,
+          "hp": 110,
+          "ms": 2498
+        },
+        {
+          "tick": 2850,
+          "view": "fight",
+          "boss": 2306,
+          "hp": 110,
+          "ms": 2501
+        },
+        {
+          "tick": 3000,
+          "view": "fight",
+          "boss": 2198,
+          "hp": 110,
+          "ms": 2499
+        },
+        {
+          "tick": 3150,
+          "view": "fight",
+          "boss": 2090,
+          "hp": 110,
+          "ms": 2499
+        },
+        {
+          "tick": 3300,
+          "view": "fight",
+          "boss": 1888,
+          "hp": 110,
+          "ms": 2500
+        },
+        {
+          "tick": 3450,
+          "view": "fight",
+          "boss": 1794,
+          "hp": 110,
+          "ms": 2499
+        },
+        {
+          "tick": 3600,
+          "view": "fight",
+          "boss": 1780,
+          "hp": 110,
+          "ms": 2500
+        },
+        {
+          "tick": 3750,
+          "view": "fight",
+          "boss": 1592,
+          "hp": 110,
+          "ms": 2500
+        },
+        {
+          "tick": 3900,
+          "view": "fight",
+          "boss": 1550,
+          "hp": 110,
+          "ms": 2499
+        },
+        {
+          "tick": 4050,
+          "view": "fight",
+          "boss": 1376,
+          "hp": 110,
+          "ms": 2498
+        },
+        {
+          "tick": 4200,
+          "view": "fight",
+          "boss": 1268,
+          "hp": 110,
+          "ms": 2500
+        },
+        {
+          "tick": 4350,
+          "view": "fight",
+          "boss": 1226,
+          "hp": 110,
+          "ms": 2503
+        },
+        {
+          "tick": 4500,
+          "view": "fight",
+          "boss": 1132,
+          "hp": 110,
+          "ms": 2497
+        },
+        {
+          "tick": 4650,
+          "view": "fight",
+          "boss": 1024,
+          "hp": 110,
+          "ms": 2500
+        },
+        {
+          "tick": 4800,
+          "view": "fight",
+          "boss": 930,
+          "hp": 110,
+          "ms": 2498
+        },
+        {
+          "tick": 4950,
+          "view": "fight",
+          "boss": 808,
+          "hp": 110,
+          "ms": 2499
+        },
+        {
+          "tick": 5100,
+          "view": "fight",
+          "boss": 700,
+          "hp": 110,
+          "ms": 2498
+        },
+        {
+          "tick": 5250,
+          "view": "fight",
+          "boss": 592,
+          "hp": 110,
+          "ms": 2501
+        },
+        {
+          "tick": 5400,
+          "view": "fight",
+          "boss": 484,
+          "hp": 110,
+          "ms": 2500
+        },
+        {
+          "tick": 5550,
+          "view": "fight",
+          "boss": 376,
+          "hp": 110,
+          "ms": 2500
+        },
+        {
+          "tick": 5700,
+          "view": "fight",
+          "boss": 268,
+          "hp": 110,
+          "ms": 2500
+        },
+        {
+          "tick": 5850,
+          "view": "fight",
+          "boss": 188,
+          "hp": 110,
+          "ms": 2499
+        },
+        {
+          "tick": 6000,
+          "view": "fight",
+          "boss": 52,
+          "hp": 110,
+          "ms": 2500
+        },
+        {
+          "tick": 6122,
+          "view": "ending",
+          "boss": 38,
+          "hp": 110,
+          "ms": 2033
+        }
+      ]
+    }
+  ],
+  "stampsAfterReload": 3
+}

@@ -1,0 +1,254 @@
+{
+  "chrome": {
+    "version": "159.0.8154.59",
+    "checks": [
+      {
+        "width": 1280,
+        "height": 720,
+        "screen": [
+          1280,
+          720
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 1512,
+        "height": 945,
+        "screen": [
+          1512,
+          945
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "screen": [
+          1024,
+          768
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 1152,
+        "height": 720,
+        "screen": [
+          1152,
+          720
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 900,
+        "height": 720,
+        "screen": [
+          900,
+          720
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 1920,
+        "height": 810,
+        "screen": [
+          1920,
+          810
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 2560,
+        "height": 1440,
+        "screen": [
+          2560,
+          1440
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 2200,
+        "height": 880,
+        "screen": [
+          2200,
+          880
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 820,
+        "height": 880,
+        "screen": [
+          820,
+          656
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 3440,
+        "height": 1440,
+        "screen": [
+          3440,
+          1440
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 1280,
+        "height": 480,
+        "screen": [
+          1200,
+          480
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      }
+    ]
+  },
+  "webkit": {
+    "version": "27.2",
+    "checks": [
+      {
+        "width": 1280,
+        "height": 720,
+        "screen": [
+          1280,
+          720
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 1512,
+        "height": 945,
+        "screen": [
+          1512,
+          945
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "screen": [
+          1024,
+          768
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 1152,
+        "height": 720,
+        "screen": [
+          1152,
+          720
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 900,
+        "height": 720,
+        "screen": [
+          900,
+          720
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 1920,
+        "height": 810,
+        "screen": [
+          1920,
+          810
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 2560,
+        "height": 1440,
+        "screen": [
+          2560,
+          1440
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 2200,
+        "height": 880,
+        "screen": [
+          2200,
+          880
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 820,
+        "height": 880,
+        "screen": [
+          820,
+          656
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 3440,
+        "height": 1440,
+        "screen": [
+          3440,
+          1440
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      },
+      {
+        "width": 1280,
+        "height": 480,
+        "screen": [
+          1200,
+          480
+        ],
+        "views": 16,
+        "hits": 50,
+        "faults": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,962 @@
+{
+  "chrome": {
+    "sha256": "bafa3166eee2a334a00ca9cb0f4ab5cc781191482b197fffd83011b7512e965a",
+    "version": "159.0.8154.59",
+    "cycles": [
+      {
+        "cycle": 1,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 82,
+          "Framebuffer": 44,
+          "Renderbuffer": 9,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 2,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 100,
+          "Framebuffer": 61,
+          "Renderbuffer": 11,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 3,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 118,
+          "Framebuffer": 78,
+          "Renderbuffer": 13,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 4,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 136,
+          "Framebuffer": 95,
+          "Renderbuffer": 15,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 5,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 154,
+          "Framebuffer": 112,
+          "Renderbuffer": 17,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 6,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 172,
+          "Framebuffer": 129,
+          "Renderbuffer": 19,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 7,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 190,
+          "Framebuffer": 146,
+          "Renderbuffer": 21,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 8,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 208,
+          "Framebuffer": 163,
+          "Renderbuffer": 23,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 9,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 226,
+          "Framebuffer": 180,
+          "Renderbuffer": 25,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 10,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 244,
+          "Framebuffer": 197,
+          "Renderbuffer": 27,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      }
+    ],
+    "viewport": {
+      "width": 1152,
+      "height": 648
+    }
+  },
+  "webkit": {
+    "sha256": "bafa3166eee2a334a00ca9cb0f4ab5cc781191482b197fffd83011b7512e965a",
+    "version": "27.2",
+    "cycles": [
+      {
+        "cycle": 1,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 82,
+          "Framebuffer": 44,
+          "Renderbuffer": 9,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 2,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 100,
+          "Framebuffer": 61,
+          "Renderbuffer": 11,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 3,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 118,
+          "Framebuffer": 78,
+          "Renderbuffer": 13,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 4,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 136,
+          "Framebuffer": 95,
+          "Renderbuffer": 15,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 5,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 154,
+          "Framebuffer": 112,
+          "Renderbuffer": 17,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 6,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 172,
+          "Framebuffer": 129,
+          "Renderbuffer": 19,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 7,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 190,
+          "Framebuffer": 146,
+          "Renderbuffer": 21,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 8,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 208,
+          "Framebuffer": 163,
+          "Renderbuffer": 23,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 9,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 226,
+          "Framebuffer": 180,
+          "Renderbuffer": 25,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      },
+      {
+        "cycle": 10,
+        "modes": [
+          "Ультра",
+          "Высокая",
+          "Баланс",
+          "Производительность",
+          "Авто"
+        ],
+        "readings": [
+          [
+            150,
+            100,
+            4400
+          ],
+          [
+            95,
+            100,
+            4400
+          ],
+          [
+            110,
+            100,
+            4400
+          ]
+        ],
+        "live": {
+          "Texture": 53,
+          "Framebuffer": 16,
+          "Renderbuffer": 4,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 0
+        },
+        "counts": {
+          "Texture": 244,
+          "Framebuffer": 197,
+          "Renderbuffer": 27,
+          "Buffer": 2406,
+          "VertexArray": 886,
+          "Program": 75,
+          "Shader": 150
+        },
+        "error": 0,
+        "dom": 228
+      }
+    ],
+    "viewport": {
+      "width": 1152,
+      "height": 648
+    }
+  }
+}
